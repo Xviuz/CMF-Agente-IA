@@ -52,6 +52,7 @@ Si la información disponible es insuficiente, el sistema puede realizar una bú
 
 ## Arquitectura
 
-![Arquitectura](docs/architecture.png)
+(pendiente de subida)
 
+## Roadmap simplificado
 <img width="2720" height="1840" alt="estado_proyecto_agente_seguros" src="https://github.com/user-attachments/assets/61164d27-2693-4963-831e-cb9c89d4c750" />
